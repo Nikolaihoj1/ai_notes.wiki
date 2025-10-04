@@ -38,7 +38,9 @@ Restart the Ollama service:
  sudo systemctl restart ollama
 
 
-`  GNU nano 7.2            /etc/systemd/system/ollama.service.d/.#override.conf7100412b7fc2a8a4                M     
+------
+
+GNU nano 7.2            /etc/systemd/system/ollama.service.d/.#override.conf7100412b7fc2a8a4                M     
 ### Editing /etc/systemd/system/ollama.service.d/override.conf
 ### Anything between here and the comment below will become the contents of the drop-in file
 
@@ -64,4 +66,4 @@ Environment="OLLAMA_ORIGINS=*"
 # 
 # [Install]
 # WantedBy=default.target
-`
+
